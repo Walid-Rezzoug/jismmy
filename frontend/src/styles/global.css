@@ -1,0 +1,131 @@
+@import './variables.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--jismy-bg);
+    color: var(--jismy-text-primary);
+  }
+
+  body {
+    background-color: var(--jismy-bg);
+    color: var(--jismy-text-primary);
+    font-family: 'Plus Jakarta Sans', 'Inter', 'Cairo', system-ui, sans-serif;
+  }
+
+  [dir='rtl'] body {
+    font-family: 'Cairo', 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .jismy-section-gradient {
+    background: var(--jismy-gradient-section);
+  }
+
+  .jismy-card {
+    background-color: var(--jismy-surface);
+    border: 1px solid var(--jismy-border);
+    border-radius: 1rem;
+    box-shadow: var(--jismy-shadow-card);
+    transition: background-color 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
+  }
+
+  .jismy-card:hover {
+    background-color: var(--jismy-elevated);
+    border-color: var(--jismy-border);
+    box-shadow: var(--jismy-shadow-card-hover);
+  }
+
+  .jismy-card-featured {
+    background: var(--jismy-gradient-surface);
+    border: 1px solid rgba(var(--jismy-blue-primary-rgb), 0.35);
+    border-radius: 1rem;
+    box-shadow: var(--jismy-shadow-glow);
+    transition: background-color 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
+  }
+
+  .jismy-card-featured:hover {
+    background: var(--jismy-elevated);
+    border-color: var(--jismy-blue-primary);
+    box-shadow: var(--jismy-shadow-glow-hover);
+  }
+
+  .jismy-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold active:scale-[0.99] transition-all disabled:opacity-50 disabled:cursor-not-allowed;
+    background-color: var(--jismy-blue-primary);
+    color: #ffffff;
+    box-shadow: var(--jismy-shadow-glow);
+  }
+
+  .jismy-btn-primary:hover:not(:disabled) {
+    background-color: var(--jismy-blue-light);
+    box-shadow: var(--jismy-shadow-glow-hover);
+  }
+
+  .jismy-btn-navy {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold active:scale-[0.99] transition-all disabled:opacity-50 disabled:cursor-not-allowed;
+    background-color: var(--jismy-elevated);
+    border: 1px solid var(--jismy-border);
+    color: var(--jismy-text-primary);
+  }
+
+  .jismy-btn-navy:hover:not(:disabled) {
+    background-color: var(--jismy-surface);
+    border-color: var(--jismy-blue-primary);
+    color: #ffffff;
+    box-shadow: var(--jismy-shadow-glow);
+  }
+
+  .jismy-btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold active:scale-[0.99] transition-all disabled:opacity-50 disabled:cursor-not-allowed;
+    background-color: transparent;
+    border: 1px solid var(--jismy-blue-primary);
+    color: var(--jismy-text-primary);
+    box-shadow: 0 2px 10px rgba(var(--jismy-blue-primary-rgb), 0.1);
+  }
+
+  .jismy-btn-secondary:hover:not(:disabled) {
+    background-color: rgba(var(--jismy-blue-primary-rgb), 0.12);
+    border-color: var(--jismy-blue-light);
+    color: var(--jismy-blue-light);
+    box-shadow: var(--jismy-shadow-glow);
+  }
+
+  .jismy-input {
+    @apply w-full rounded-xl px-3.5 py-2.5 text-sm transition-all;
+    background-color: var(--jismy-surface);
+    border: 1px solid var(--jismy-border);
+    color: var(--jismy-text-primary);
+  }
+
+  .jismy-input::placeholder {
+    color: var(--jismy-text-secondary);
+    opacity: 0.75;
+  }
+
+  .jismy-input:focus {
+    outline: none;
+    border-color: var(--jismy-blue-primary);
+    box-shadow: var(--jismy-focus-ring);
+  }
+
+  .jismy-selected-gradient {
+    background: var(--jismy-gradient-highlight);
+    color: #ffffff;
+    box-shadow: var(--jismy-shadow-glow);
+  }
+
+  .jismy-label-accent {
+    color: var(--jismy-blue-light);
+  }
+
+  .jismy-badge {
+    background-color: rgba(var(--jismy-blue-primary-rgb), 0.12);
+    border: 1px solid rgba(var(--jismy-blue-primary-rgb), 0.3);
+    color: var(--jismy-blue-light);
+  }
+}

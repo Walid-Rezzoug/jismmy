@@ -1,0 +1,48 @@
+[17-Dec-2026 21:52:27 Africa/Algiers] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 55
+[17-Dec-2026 21:52:27 Africa/Algiers] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 56
+[17-Dec-2026 21:52:27 Africa/Algiers] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 57
+[17-Dec-2026 21:52:27 Africa/Algiers] PHP Warning:  session_name(): Session name cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 62
+[17-Dec-2026 21:52:27 Africa/Algiers] PHP Warning:  session_set_cookie_params(): Session cookie parameters cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 63
+[17-Dec-2026 21:52:27 Africa/Algiers] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 72
+[17-Dec-2026 21:52:27 Africa/Algiers] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 55
+[17-Dec-2026 21:52:27 Africa/Algiers] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 56
+[17-Dec-2026 21:52:27 Africa/Algiers] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 57
+[17-Dec-2026 21:52:27 Africa/Algiers] PHP Warning:  session_name(): Session name cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 62
+[17-Dec-2026 21:52:27 Africa/Algiers] PHP Warning:  session_set_cookie_params(): Session cookie parameters cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 63
+[17-Dec-2026 21:52:27 Africa/Algiers] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 72
+[17-Dec-2026 22:05:59 Africa/Algiers] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 55
+[17-Dec-2026 22:05:59 Africa/Algiers] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 56
+[17-Dec-2026 22:05:59 Africa/Algiers] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 57
+[17-Dec-2026 22:05:59 Africa/Algiers] PHP Warning:  session_name(): Session name cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 62
+[17-Dec-2026 22:05:59 Africa/Algiers] PHP Warning:  session_set_cookie_params(): Session cookie parameters cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 63
+[17-Dec-2026 22:05:59 Africa/Algiers] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 72
+[17-Dec-2026 22:05:59 Africa/Algiers] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 55
+[17-Dec-2026 22:05:59 Africa/Algiers] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 56
+[17-Dec-2026 22:05:59 Africa/Algiers] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 57
+[17-Dec-2026 22:05:59 Africa/Algiers] PHP Warning:  session_name(): Session name cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 62
+[17-Dec-2026 22:05:59 Africa/Algiers] PHP Warning:  session_set_cookie_params(): Session cookie parameters cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 63
+[17-Dec-2026 22:05:59 Africa/Algiers] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 72
+[17-Dec-2026 22:20:20 Africa/Algiers] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 55
+[17-Dec-2026 22:20:20 Africa/Algiers] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 56
+[17-Dec-2026 22:20:20 Africa/Algiers] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 57
+[17-Dec-2026 22:20:20 Africa/Algiers] PHP Warning:  session_name(): Session name cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 62
+[17-Dec-2026 22:20:20 Africa/Algiers] PHP Warning:  session_set_cookie_params(): Session cookie parameters cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 63
+[17-Dec-2026 22:20:20 Africa/Algiers] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 72
+[17-Dec-2026 22:20:21 Africa/Algiers] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 55
+[17-Dec-2026 22:20:21 Africa/Algiers] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 56
+[17-Dec-2026 22:20:21 Africa/Algiers] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 57
+[17-Dec-2026 22:20:21 Africa/Algiers] PHP Warning:  session_name(): Session name cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 62
+[17-Dec-2026 22:20:21 Africa/Algiers] PHP Warning:  session_set_cookie_params(): Session cookie parameters cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 63
+[17-Dec-2026 22:20:21 Africa/Algiers] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 72
+[17-Dec-2026 22:32:07 Africa/Algiers] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 55
+[17-Dec-2026 22:32:07 Africa/Algiers] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 56
+[17-Dec-2026 22:32:07 Africa/Algiers] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 57
+[17-Dec-2026 22:32:07 Africa/Algiers] PHP Warning:  session_name(): Session name cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 62
+[17-Dec-2026 22:32:07 Africa/Algiers] PHP Warning:  session_set_cookie_params(): Session cookie parameters cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 63
+[17-Dec-2026 22:32:07 Africa/Algiers] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 72
+[17-Dec-2026 22:32:07 Africa/Algiers] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 55
+[17-Dec-2026 22:32:07 Africa/Algiers] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 56
+[17-Dec-2026 22:32:07 Africa/Algiers] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 57
+[17-Dec-2026 22:32:07 Africa/Algiers] PHP Warning:  session_name(): Session name cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 62
+[17-Dec-2026 22:32:07 Africa/Algiers] PHP Warning:  session_set_cookie_params(): Session cookie parameters cannot be changed after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 63
+[17-Dec-2026 22:32:07 Africa/Algiers] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in D:\Projet\jismy1\backend\helpers\security.php on line 72

@@ -1,0 +1,54 @@
+:root {
+  /* Official Jismy Color Palette */
+  --jismy-bg: #0B0F14;
+  --jismy-surface: #151B23;
+  --jismy-elevated: #202936;
+  --jismy-blue-primary: #168BFF;
+  --jismy-blue-light: #36A3FF;
+  --jismy-blue-dark: #0875E1;
+  --jismy-text-primary: #F5F7FA;
+  --jismy-text-secondary: #9AA6B2;
+  --jismy-border: #293442;
+
+  /* RGB channels for Tailwind opacity modifiers & alpha composition */
+  --jismy-bg-rgb: 11 15 20;
+  --jismy-surface-rgb: 21 27 35;
+  --jismy-elevated-rgb: 32 41 54;
+  --jismy-blue-primary-rgb: 22 139 255;
+  --jismy-blue-light-rgb: 54 163 255;
+  --jismy-blue-dark-rgb: 8 117 225;
+  --jismy-text-primary-rgb: 245 247 250;
+  --jismy-text-secondary-rgb: 154 166 178;
+  --jismy-border-rgb: 41 52 66;
+
+  /* Gradients & Subtle Effects */
+  --jismy-gradient-highlight: linear-gradient(90deg, #0875E1, #36A3FF);
+  --jismy-gradient-section: linear-gradient(180deg, #0B0F14 0%, #10161E 50%, #0B0F14 100%);
+  --jismy-gradient-surface: linear-gradient(180deg, #151B23 0%, #11161D 100%);
+  --jismy-shadow-glow: 0 4px 18px rgba(22, 139, 255, 0.22);
+  --jismy-shadow-glow-hover: 0 6px 24px rgba(54, 163, 255, 0.30);
+  --jismy-shadow-card: 0 4px 18px rgba(0, 0, 0, 0.24);
+  --jismy-shadow-card-hover: 0 8px 24px rgba(0, 0, 0, 0.34), 0 0 0 1px rgba(22, 139, 255, 0.16);
+  --jismy-focus-ring: 0 0 0 3px rgba(22, 139, 255, 0.22);
+}
+
+html.light {
+  --jismy-bg: #F5F7FA;
+  --jismy-surface: #FFFFFF;
+  --jismy-elevated: #EAF0F6;
+  --jismy-text-primary: #0B0F14;
+  --jismy-text-secondary: #4B5766;
+  --jismy-border: #D5DEE8;
+
+  --jismy-bg-rgb: 245 247 250;
+  --jismy-surface-rgb: 255 255 255;
+  --jismy-elevated-rgb: 234 240 246;
+  --jismy-text-primary-rgb: 11 15 20;
+  --jismy-text-secondary-rgb: 75 87 102;
+  --jismy-border-rgb: 213 222 232;
+
+  --jismy-gradient-section: linear-gradient(180deg, #F5F7FA 0%, #EDF2F8 50%, #F5F7FA 100%);
+  --jismy-gradient-surface: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%);
+  --jismy-shadow-card: 0 2px 10px rgba(11, 15, 20, 0.05);
+  --jismy-shadow-card-hover: 0 8px 20px rgba(22, 139, 255, 0.12);
+}
